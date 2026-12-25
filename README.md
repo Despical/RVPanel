@@ -12,12 +12,12 @@
 
 **RVPanel** brings eight tools to **RV There Yet?** in one mouse-driven menu. Press **Insert** to level a tipped RV, tune a downshift or set up a rainy sunset.
 
-[Installation guide](https://docs.despical.dev/rvpanel/getting-started/) · [Feature guides](https://docs.despical.dev/rvpanel/) · [Report an issue](https://github.com/Despical/RVPanel/issues/new/choose)
+[Nexus Mods](https://www.nexusmods.com/rvthereyet/mods/100) · [Installation guide](https://docs.despical.dev/rvpanel/getting-started/) · [Feature guides](https://docs.despical.dev/rvpanel/) · [Report an issue](https://github.com/Despical/RVPanel/issues/new/choose)
 
 ## Install
 
 1. Close the game and install [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases) for RV There Yet? on Windows.
-2. [Download the release ZIP](https://github.com/Despical/RVPanel/releases/latest) and extract its **RVPanel** folder into `Ride\Binaries\Win64\ue4ss\Mods`.
+2. Download the ZIP from [Nexus Mods](https://www.nexusmods.com/rvthereyet/mods/100) or [GitHub Releases](https://github.com/Despical/RVPanel/releases/latest) and extract its **RVPanel** folder into `Ride\Binaries\Win64\ue4ss\Mods`.
 3. Check for `Mods\RVPanel\enabled.txt` and `Mods\RVPanel\Scripts\main.lua`. Start a session and press **Insert**.
 
 Upgrading from separate mods? Move the old feature folders out of Mods first.
