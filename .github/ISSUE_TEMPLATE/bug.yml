@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a problem with RVPanel.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: setup
+    attributes:
+      label: Game and mod setup
+      description: Include game, RVPanel and UE4SS versions, other mods, and whether you were playing solo, hosting or joining.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which controls did you use? What did you expect and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant UE4SS log lines
+      description: Remove personal paths, account identifiers and session details before posting.
+      render: text
