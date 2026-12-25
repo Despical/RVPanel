@@ -17,10 +17,10 @@
 ## Install
 
 1. Close the game and install [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases) for RV There Yet? on Windows.
-2. [Download the source ZIP](https://github.com/Despical/RVPanel/archive/refs/heads/main.zip). Open the outer folder and copy the inner **RVPanel** folder to `Ride\Binaries\Win64\ue4ss\Mods`.
+2. [Download the release ZIP](https://github.com/Despical/RVPanel/releases/latest) and extract its **RVPanel** folder into `Ride\Binaries\Win64\ue4ss\Mods`.
 3. Check for `Mods\RVPanel\enabled.txt` and `Mods\RVPanel\Scripts\main.lua`. Start a session and press **Insert**.
 
-Upgrading from separate mods? Move the old feature folders out of Mods first. [English instructions](RVPanel/README-EN.txt) · [Turkish instructions](RVPanel/README-TR.txt)
+Upgrading from separate mods? Move the old feature folders out of Mods first.
 
 ## Default controls
 
@@ -50,5 +50,3 @@ Development used Windows, Unreal Engine 5.6 and UE4SS 4.0.0 Experimental (35126d
 ## Development and license
 
 See [Contributing](CONTRIBUTING.md) for tests and packaging. RVPanel source code is licensed under [GPL-3.0-only](LICENSE). The game, its assets and UE4SS belong to their respective owners. This is an independent community mod.
-
-[Despical](https://despical.dev/) · [Sponsor development](https://github.com/sponsors/Despical)
